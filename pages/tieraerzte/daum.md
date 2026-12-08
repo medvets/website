@@ -1,4 +1,4 @@
-title: Tierarztpraxis Krainhagener Dorftierarzt Claudia Daum
+title: Dorftierarzt Krainhagen, Claudia Daum
 
 Telefon: 05724/9770999
 
