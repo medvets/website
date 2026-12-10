@@ -71,7 +71,7 @@ Tierarztpraxis Paeger
 ------------------------------------------------------------------------------------
 - 25.12.2026
 
-[Tierarztpraxis Bückeburg - Radtke (ehemals Güldenhaupt)](tieraerzte/radtke.html)
+[Tierarztpraxis Bückeburg - Radtke ](tieraerzte/radtke.html)
 -------------------------------------------------------------
 - 26.12.2026
 
@@ -79,7 +79,7 @@ Tierarztpraxis Paeger
 -------------------------------------------------------------
 - 27.12.2026
 
-[Tierarztpraxis Bückeburg - Radtke (ehemals Güldenhaupt)](tieraerzte/radtke.html)
+[Tierarztpraxis Bückeburg - Radtke ](tieraerzte/radtke.html)
 -------------------------------------------------------------
 - 28.12.2026
 
