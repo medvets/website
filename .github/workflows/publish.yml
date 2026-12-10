@@ -15,7 +15,7 @@ jobs:
         path: 'website'
       # will checkout the website repository as the default action
 
-    - name: Set up Python 3.11
+    - name: Set up Python 3.8
       uses: actions/setup-python@v6
       with:
         python-version: 3.11
