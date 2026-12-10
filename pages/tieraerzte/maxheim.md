@@ -1,4 +1,4 @@
-title: Tierarztpraxis Kerstin Maxheim (ehemals Wolandowitsch)
+title: Tierarztpraxis Kerstin Maxheim
 
 Inhaberin: Kerstin Maxheim
 
