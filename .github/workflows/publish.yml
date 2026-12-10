@@ -1,61 +1,60 @@
-# This workflow will build the website with pelican and publish (deploy) it to a webserver
+
+# Build the website with Pelican and publish it to the webserver
 
 name: Publish website
 
 on:
   push:
     branches: [ master ]
+  workflow_dispatch:
 
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
-    - uses: actions/checkout@v6
-      with:
-        path: 'website'
-      # will checkout the website repository as the default action
+      - name: Checkout website
+        uses: actions/checkout@v6
+        with:
+          path: 'website'
 
-    - name: Set up Python 3.8
-      uses: actions/setup-python@v6
-      with:
-        python-version: 3.11
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
 
-    - name: Install dependencies
-      run: |
-        python -m pip install --upgrade pelican==4.6.0 jinja2==3.0.3 markdown==3.3.6
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install pelican==4.6.0 jinja2==3.0.3 markdown==3.3.6
 
-    - name: Checkout medvets-theme
-      uses: actions/checkout@v2
-      with:
-        repository: 'medvets/medvets-theme'
-        path: 'medvets-theme'
-     
-    - name: Checkout hierarchy plugin (from Samuels fork of pelican-plugins)
-      uses: actions/checkout@v2
-      with:
-        repository: 'samueljohn/pelican-plugins'
-        path: 'pelican-plugins'
-        
-    - name: Build website
-      id: build
-      run: |
-        ls
-        pelican -s website/pelicanconf.py -v -D 
-        ls -la html/
+      - name: Checkout medvets-theme
+        uses: actions/checkout@v6
+        with:
+          repository: 'medvets/medvets-theme'
+          path: 'medvets-theme'
 
-    - name: Sync files to web server
-      id: deploy
-      uses: Burnett01/rsync-deployments@4.1
-      # Generate like so:
-      # ssh-keygen -f ~/.ssh/deploy_key_rsa -q -P "" 
-      # cat ~/.ssh/deploy_key_rsa.pub
-      # Add pub key to ~/.ssh/authorized_hosts
-      # Add private deploy_key_rsa to Github as a secret on the website
-      with:
-        switches: -avzr --delete
-        path: html/
-        remote_path: /var/www/virtual/medvets/html/
-        remote_host: vanness.uberspace.de
-        remote_user: medvets
-        remote_key: ${{ secrets.DEPLOY_KEY }}
-        
+      - name: Checkout hierarchy plugin
+        uses: actions/checkout@v6
+        with:
+          repository: 'samueljohn/pelican-plugins'
+          path: 'pelican-plugins'
+
+      - name: Build website
+        id: build
+        run: |
+          ls
+          pelican -s website/pelicanconf.py -v -D
+          ls -la html/
+          test -s html/index.html
+
+      - name: Sync files to web server
+        id: deploy
+        uses: burnett01/rsync-deployments@v9
+        with:
+          switches: -avzr
+          path: html/
+          remote_path: /var/www/virtual/medvets/html/
+          remote_host: vanness.uberspace.de
+          remote_user: medvets
+          remote_key: ${{ secrets.DEPLOY_KEY }}
