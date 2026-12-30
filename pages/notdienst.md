@@ -99,6 +99,1058 @@ Tierarztpraxis Paeger
 -------------------------------------------------------------------------
 - 02.01.2027 - 03.01.2027
 
+[Praxis Zimmermann](tieraerzte/zimmermann.html)
+---
+- 04.01.2027
+
+Tierarztpraxis Paeger
+---
+- 05.01.2027
+
+[Praxis Daum](tieraerzte/daum.html)
+---
+- 06.01.2027
+
+[Praxis Schuster](tieraerzte/finkbeiner.html)
+---
+- 07.01.2027
+
+[Praxis Welge](tieraerzte/welge.html)
+---
+- 08.01.2027 - 10.01.2027
+
+[Praxis Maxheim](tieraerzte/maxheim.html)
+---
+- 11.01.2027
+
+[Tierarztpraxis Lauenau](tieraerzte/lauenau.html)
+---
+- 12.01.2027
+
+[Tierarztpraxis Rinteln](tieraerzte/tierarztpraxis-rinteln.html)
+---
+- 13.01.2027
+
+[Praxis Steinbach & Heidemann](tieraerzte/steinbach.html)
+---
+- 14.01.2027
+
+[Praxis Schönfeld](tieraerzte/schoenfeld.html)
+---
+- 15.01.2027 - 17.01.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 18.01.2027
+
+[Praxis Beiße](tieraerzte/beisse.html)
+---
+- 19.01.2027
+
+[Tierarztpraxis in der Altstadt Rinteln](tieraerzte/altstadt-rinteln.html)
+---
+- 20.01.2027
+
+[Praxis Van der Weijden](tieraerzte/anton.html)
+---
+- 21.01.2027
+
+[Praxis Zimmermann](tieraerzte/zimmermann.html)
+---
+- 22.01.2027 - 24.01.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 25.01.2027
+
+[Tierarztpraxis Bachmann](tieraerzte/bachmann.html)
+---
+- 26.01.2027
+
+[Praxis Schuster](tieraerzte/finkbeiner.html)
+---
+- 27.01.2027
+
+[Tierarztpraxis Bückeburg - Radtke](tieraerzte/radtke.html)
+---
+- 28.01.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 29.01.2027 - 31.01.2027
+
+[Praxis Extertalbahn](tieraerzte/extertalbahn.html)
+---
+- 01.02.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 02.02.2027
+
+[Praxis von Götz](tieraerzte/von-goetz.html)
+---
+- 03.02.2027
+
+[Praxis Schönfeld](tieraerzte/schoenfeld.html)
+---
+- 04.02.2027
+
+[Tierarztpraxis Rinteln](tieraerzte/tierarztpraxis-rinteln.html)
+---
+- 05.02.2027 - 07.02.2027
+
+[Tierarztpraxis Lauenau](tieraerzte/lauenau.html)
+---
+- 08.02.2027
+
+[Praxis Beiße](tieraerzte/beisse.html)
+---
+- 09.02.2027
+
+[Praxis Welge](tieraerzte/welge.html)
+---
+- 10.02.2027
+
+Tierarztpraxis Paeger
+---
+- 11.02.2027
+
+[Tierarztpraxis in der Altstadt Rinteln](tieraerzte/altstadt-rinteln.html)
+---
+- 12.02.2027 - 14.02.2027
+
+[Praxis Steinbach & Heidemann](tieraerzte/steinbach.html)
+---
+- 15.02.2027
+
+[Praxis Zimmermann](tieraerzte/zimmermann.html)
+---
+- 16.02.2027
+
+[Praxis Schuster](tieraerzte/finkbeiner.html)
+---
+- 17.02.2027
+
+[Praxis Leis](tieraerzte/leis.html)
+---
+- 18.02.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 19.02.2027 - 21.02.2027
+
+[Praxis Schlingloff](tieraerzte/schlingloff.html)
+---
+- 22.02.2027
+
+[Tierarztpraxis Lauenau](tieraerzte/lauenau.html)
+---
+- 23.02.2027
+
+[Tierarztpraxis Rinteln](tieraerzte/tierarztpraxis-rinteln.html)
+---
+- 24.02.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 25.02.2027
+
+[Praxis Shcherbyna](tieraerzte/shcherbyna.html)
+---
+- 26.02.2027 - 28.02.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 01.03.2027
+
+[Praxis Extertalbahn](tieraerzte/extertalbahn.html)
+---
+- 02.03.2027
+
+[Praxis Beiße](tieraerzte/beisse.html)
+---
+- 03.03.2027
+
+[Praxis Shcherbyna](tieraerzte/shcherbyna.html)
+---
+- 04.03.2027
+
+[Praxis Schlingloff](tieraerzte/schlingloff.html)
+---
+- 05.03.2027 - 07.03.2027
+
+Tierarztpraxis Paeger
+---
+- 08.03.2027
+
+[Tierarztpraxis Bückeburg - Radtke](tieraerzte/radtke.html)
+---
+- 09.03.2027
+
+[Praxis Schönfeld](tieraerzte/schoenfeld.html)
+---
+- 10.03.2027
+
+[Praxis von Götz](tieraerzte/von-goetz.html)
+---
+- 11.03.2027
+
+[Tierarztpraxis Lauenau](tieraerzte/lauenau.html)
+---
+- 12.03.2027 - 14.03.2027
+
+[Praxis Maxheim](tieraerzte/maxheim.html)
+---
+- 15.03.2027
+
+[Praxis Schuster](tieraerzte/finkbeiner.html)
+---
+- 16.03.2027
+
+[Praxis Steinbach & Heidemann](tieraerzte/steinbach.html)
+---
+- 17.03.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 18.03.2027
+
+[Praxis Schönfeld](tieraerzte/schoenfeld.html)
+---
+- 19.03.2027 - 21.03.2027
+
+[Praxis Extertalbahn](tieraerzte/extertalbahn.html)
+---
+- 22.03.2027
+
+[Praxis Daum](tieraerzte/daum.html)
+---
+- 23.03.2027
+
+[Tierarztpraxis Rinteln](tieraerzte/tierarztpraxis-rinteln.html)
+---
+- 24.03.2027
+
+[Tierarztpraxis in der Altstadt Rinteln](tieraerzte/altstadt-rinteln.html)
+---
+- 25.03.2027
+
+[Praxis Schlingloff](tieraerzte/schlingloff.html)
+---
+- 26.03.2027
+
+[Praxis Extertalbahn](tieraerzte/extertalbahn.html)
+---
+- 27.03.2027 - 28.03.2027
+
+[Praxis Schuster](tieraerzte/finkbeiner.html)
+---
+- 29.03.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 30.03.2027
+
+[Praxis Zimmermann](tieraerzte/zimmermann.html)
+---
+- 31.03.2027
+
+[Praxis Schlingloff](tieraerzte/schlingloff.html)
+---
+- 01.04.2027
+
+[Tierarztpraxis Bachmann](tieraerzte/bachmann.html)
+---
+- 02.04.2027 - 04.04.2027
+
+[Tierarztpraxis Rinteln](tieraerzte/tierarztpraxis-rinteln.html)
+---
+- 05.04.2027
+
+[Tierarztpraxis Bachmann](tieraerzte/bachmann.html)
+---
+- 06.04.2027
+
+[Praxis Maxheim](tieraerzte/maxheim.html)
+---
+- 07.04.2027
+
+[Praxis von Götz](tieraerzte/von-goetz.html)
+---
+- 08.04.2027
+
+[Praxis Leis](tieraerzte/leis.html)
+---
+- 09.04.2027 - 11.04.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 12.04.2027
+
+[Praxis Van der Weijden](tieraerzte/anton.html)
+---
+- 13.04.2027
+
+[Praxis Extertalbahn](tieraerzte/extertalbahn.html)
+---
+- 14.04.2027
+
+[Praxis Beiße](tieraerzte/beisse.html)
+---
+- 15.04.2027
+
+[Praxis Schönfeld](tieraerzte/schoenfeld.html)
+---
+- 16.04.2027 - 18.04.2027
+
+[Tierarztpraxis in der Altstadt Rinteln](tieraerzte/altstadt-rinteln.html)
+---
+- 19.04.2027
+
+Tierarztpraxis Paeger
+---
+- 20.04.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 21.04.2027
+
+[Praxis Zimmermann](tieraerzte/zimmermann.html)
+---
+- 22.04.2027
+
+[Tierarztpraxis Bückeburg - Radtke](tieraerzte/radtke.html)
+---
+- 23.04.2027 - 25.04.2027
+
+[Praxis Schuster](tieraerzte/finkbeiner.html)
+---
+- 26.04.2027
+
+[Praxis Welge](tieraerzte/welge.html)
+---
+- 27.04.2027
+
+[Praxis Shcherbyna](tieraerzte/shcherbyna.html)
+---
+- 28.04.2027
+
+[Praxis Extertalbahn](tieraerzte/extertalbahn.html)
+---
+- 29.04.2027
+
+[Praxis Maxheim](tieraerzte/maxheim.html)
+---
+- 30.04.2027 - 02.05.2027
+
+[Tierarztpraxis Lauenau](tieraerzte/lauenau.html)
+---
+- 03.05.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 04.05.2027
+
+[Tierarztpraxis Bückeburg - Radtke](tieraerzte/radtke.html)
+---
+- 05.05.2027
+
+[Praxis Schlingloff](tieraerzte/schlingloff.html)
+---
+- 06.05.2027
+
+[Praxis von Götz](tieraerzte/von-goetz.html)
+---
+- 07.05.2027 - 09.05.2027
+
+[Praxis Beiße](tieraerzte/beisse.html)
+---
+- 10.05.2027
+
+[Tierarztpraxis Rinteln](tieraerzte/tierarztpraxis-rinteln.html)
+---
+- 11.05.2027
+
+[Praxis Shcherbyna](tieraerzte/shcherbyna.html)
+---
+- 12.05.2027
+
+[Tierarztpraxis Lauenau](tieraerzte/lauenau.html)
+---
+- 13.05.2027
+
+[Praxis Zimmermann](tieraerzte/zimmermann.html)
+---
+- 14.05.2027 - 16.05.2027
+
+[Praxis Steinbach & Heidemann](tieraerzte/steinbach.html)
+---
+- 17.05.2027
+
+[Praxis Daum](tieraerzte/daum.html)
+---
+- 18.05.2027
+
+[Praxis Schuster](tieraerzte/finkbeiner.html)
+---
+- 19.05.2027
+
+[Praxis Schlingloff](tieraerzte/schlingloff.html)
+---
+- 20.05.2027
+
+[Praxis Schönfeld](tieraerzte/schoenfeld.html)
+---
+- 21.05.2027 - 23.05.2027
+
+[Praxis Beiße](tieraerzte/beisse.html)
+---
+- 24.05.2027
+
+[Praxis Extertalbahn](tieraerzte/extertalbahn.html)
+---
+- 25.05.2027
+
+[Tierarztpraxis Rinteln](tieraerzte/tierarztpraxis-rinteln.html)
+---
+- 26.05.2027
+
+[Praxis Schlingloff](tieraerzte/schlingloff.html)
+---
+- 27.05.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 28.05.2027 - 30.05.2027
+
+[Praxis Leis](tieraerzte/leis.html)
+---
+- 31.05.2027
+
+[Praxis Shcherbyna](tieraerzte/shcherbyna.html)
+---
+- 01.06.2027
+
+[Praxis von Götz](tieraerzte/von-goetz.html)
+---
+- 02.06.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 03.06.2027
+
+[Tierarztpraxis in der Altstadt Rinteln](tieraerzte/altstadt-rinteln.html)
+---
+- 04.06.2027 - 06.06.2027
+
+Tierarztpraxis Paeger
+---
+- 07.06.2027
+
+[Praxis Schlingloff](tieraerzte/schlingloff.html)
+---
+- 08.06.2027
+
+[Tierarztpraxis Bachmann](tieraerzte/bachmann.html)
+---
+- 09.06.2027
+
+[Praxis Zimmermann](tieraerzte/zimmermann.html)
+---
+- 10.06.2027
+
+[Tierarztpraxis Rinteln](tieraerzte/tierarztpraxis-rinteln.html)
+---
+- 11.06.2027 - 13.06.2027
+
+[Tierarztpraxis Lauenau](tieraerzte/lauenau.html)
+---
+- 14.06.2027
+
+[Praxis Beiße](tieraerzte/beisse.html)
+---
+- 15.06.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 16.06.2027
+
+[Praxis Extertalbahn](tieraerzte/extertalbahn.html)
+---
+- 17.06.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 18.06.2027 - 20.06.2027
+
+[Praxis Maxheim](tieraerzte/maxheim.html)
+---
+- 21.06.2027
+
+[Praxis Steinbach & Heidemann](tieraerzte/steinbach.html)
+---
+- 22.06.2027
+
+[Praxis Van der Weijden](tieraerzte/anton.html)
+---
+- 23.06.2027
+
+[Tierarztpraxis in der Altstadt Rinteln](tieraerzte/altstadt-rinteln.html)
+---
+- 24.06.2027
+
+[Praxis Shcherbyna](tieraerzte/shcherbyna.html)
+---
+- 25.06.2027 - 27.06.2027
+
+[Praxis von Götz](tieraerzte/von-goetz.html)
+---
+- 28.06.2027
+
+[Praxis Schuster](tieraerzte/finkbeiner.html)
+---
+- 29.06.2027
+
+[Praxis Leis](tieraerzte/leis.html)
+---
+- 30.06.2027
+
+[Praxis Beiße](tieraerzte/beisse.html)
+---
+- 01.07.2027
+
+[Tierarztpraxis Lauenau](tieraerzte/lauenau.html)
+---
+- 02.07.2027 - 04.07.2027
+
+[Praxis Steinbach & Heidemann](tieraerzte/steinbach.html)
+---
+- 05.07.2027
+
+[Tierarztpraxis Bückeburg - Radtke](tieraerzte/radtke.html)
+---
+- 06.07.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 07.07.2027
+
+Tierarztpraxis Paeger
+---
+- 08.07.2027
+
+[Tierarztpraxis Bachmann](tieraerzte/bachmann.html)
+---
+- 09.07.2027 - 11.07.2027
+
+[Praxis Extertalbahn](tieraerzte/extertalbahn.html)
+---
+- 12.07.2027
+
+[Praxis Steinbach & Heidemann](tieraerzte/steinbach.html)
+---
+- 13.07.2027
+
+[Praxis Daum](tieraerzte/daum.html)
+---
+- 14.07.2027
+
+[Tierarztpraxis Bückeburg - Radtke](tieraerzte/radtke.html)
+---
+- 15.07.2027
+
+[Praxis Schlingloff](tieraerzte/schlingloff.html)
+---
+- 16.07.2027 - 18.07.2027
+
+[Praxis Van der Weijden](tieraerzte/anton.html)
+---
+- 19.07.2027
+
+[Praxis Zimmermann](tieraerzte/zimmermann.html)
+---
+- 20.07.2027
+
+[Praxis Extertalbahn](tieraerzte/extertalbahn.html)
+---
+- 21.07.2027
+
+[Tierarztpraxis Rinteln](tieraerzte/tierarztpraxis-rinteln.html)
+---
+- 22.07.2027
+
+[Praxis Schlingloff](tieraerzte/schlingloff.html)
+---
+- 23.07.2027 - 25.07.2027
+
+[Praxis Leis](tieraerzte/leis.html)
+---
+- 26.07.2027
+
+[Praxis von Götz](tieraerzte/von-goetz.html)
+---
+- 27.07.2027
+
+[Praxis Welge](tieraerzte/welge.html)
+---
+- 28.07.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 29.07.2027
+
+[Praxis Extertalbahn](tieraerzte/extertalbahn.html)
+---
+- 30.07.2027 - 01.08.2027
+
+[Praxis Leis](tieraerzte/leis.html)
+---
+- 02.08.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 03.08.2027
+
+[Praxis Shcherbyna](tieraerzte/shcherbyna.html)
+---
+- 04.08.2027
+
+Tierarztpraxis Paeger
+---
+- 05.08.2027
+
+[Praxis Schuster](tieraerzte/finkbeiner.html)
+---
+- 06.08.2027 - 08.08.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 09.08.2027
+
+Tierarztpraxis Paeger
+---
+- 10.08.2027
+
+[Praxis Extertalbahn](tieraerzte/extertalbahn.html)
+---
+- 11.08.2027
+
+[Tierarztpraxis Bachmann](tieraerzte/bachmann.html)
+---
+- 12.08.2027
+
+[Praxis Van der Weijden](tieraerzte/anton.html)
+---
+- 13.08.2027 - 15.08.2027
+
+[Praxis Steinbach & Heidemann](tieraerzte/steinbach.html)
+---
+- 16.08.2027
+
+[Tierarztpraxis Bückeburg - Radtke](tieraerzte/radtke.html)
+---
+- 17.08.2027
+
+[Praxis Zimmermann](tieraerzte/zimmermann.html)
+---
+- 18.08.2027
+
+[Praxis Van der Weijden](tieraerzte/anton.html)
+---
+- 19.08.2027
+
+[Praxis Leis](tieraerzte/leis.html)
+---
+- 20.08.2027 - 22.08.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 23.08.2027
+
+[Tierarztpraxis Rinteln](tieraerzte/tierarztpraxis-rinteln.html)
+---
+- 24.08.2027
+
+[Praxis Beiße](tieraerzte/beisse.html)
+---
+- 25.08.2027
+
+[Tierarztpraxis Lauenau](tieraerzte/lauenau.html)
+---
+- 26.08.2027
+
+[Praxis Maxheim](tieraerzte/maxheim.html)
+---
+- 27.08.2027 - 29.08.2027
+
+[Praxis von Götz](tieraerzte/von-goetz.html)
+---
+- 30.08.2027
+
+[Praxis Extertalbahn](tieraerzte/extertalbahn.html)
+---
+- 31.08.2027
+
+[Praxis Welge](tieraerzte/welge.html)
+---
+- 01.09.2027
+
+[Praxis Schönfeld](tieraerzte/schoenfeld.html)
+---
+- 02.09.2027
+
+[Praxis Beiße](tieraerzte/beisse.html)
+---
+- 03.09.2027 - 05.09.2027
+
+[Praxis Zimmermann](tieraerzte/zimmermann.html)
+---
+- 06.09.2027
+
+[Praxis Leis](tieraerzte/leis.html)
+---
+- 07.09.2027
+
+[Praxis Schuster](tieraerzte/finkbeiner.html)
+---
+- 08.09.2027
+
+Tierarztpraxis Paeger
+---
+- 09.09.2027
+
+[Praxis Steinbach & Heidemann](tieraerzte/steinbach.html)
+---
+- 10.09.2027 - 12.09.2027
+
+[Praxis Beiße](tieraerzte/beisse.html)
+---
+- 13.09.2027
+
+[Tierarztpraxis Lauenau](tieraerzte/lauenau.html)
+---
+- 14.09.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 15.09.2027
+
+[Praxis Extertalbahn](tieraerzte/extertalbahn.html)
+---
+- 16.09.2027
+
+[Tierarztpraxis Bückeburg - Radtke](tieraerzte/radtke.html)
+---
+- 17.09.2027 - 19.09.2027
+
+[Tierarztpraxis in der Altstadt Rinteln](tieraerzte/altstadt-rinteln.html)
+---
+- 20.09.2027
+
+[Praxis Zimmermann](tieraerzte/zimmermann.html)
+---
+- 21.09.2027
+
+[Tierarztpraxis Rinteln](tieraerzte/tierarztpraxis-rinteln.html)
+---
+- 22.09.2027
+
+[Praxis von Götz](tieraerzte/von-goetz.html)
+---
+- 23.09.2027
+
+[Praxis Schönfeld](tieraerzte/schoenfeld.html)
+---
+- 24.09.2027 - 26.09.2027
+
+[Praxis Maxheim](tieraerzte/maxheim.html)
+---
+- 27.09.2027
+
+[Praxis Van der Weijden](tieraerzte/anton.html)
+---
+- 28.09.2027
+
+[Praxis Steinbach & Heidemann](tieraerzte/steinbach.html)
+---
+- 29.09.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 30.09.2027
+
+[Praxis von Götz](tieraerzte/von-goetz.html)
+---
+- 01.10.2027 - 03.10.2027
+
+[Praxis Steinbach & Heidemann](tieraerzte/steinbach.html)
+---
+- 04.10.2027
+
+[Praxis Daum](tieraerzte/daum.html)
+---
+- 05.10.2027
+
+[Tierarztpraxis Lauenau](tieraerzte/lauenau.html)
+---
+- 06.10.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 07.10.2027
+
+[Praxis Welge](tieraerzte/welge.html)
+---
+- 08.10.2027 - 10.10.2027
+
+[Tierarztpraxis Bachmann](tieraerzte/bachmann.html)
+---
+- 11.10.2027
+
+Tierarztpraxis Paeger
+---
+- 12.10.2027
+
+[Praxis Schönfeld](tieraerzte/schoenfeld.html)
+---
+- 13.10.2027
+
+[Praxis Schuster](tieraerzte/finkbeiner.html)
+---
+- 14.10.2027
+
+[Praxis Zimmermann](tieraerzte/zimmermann.html)
+---
+- 15.10.2027 - 17.10.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 18.10.2027
+
+[Praxis Beiße](tieraerzte/beisse.html)
+---
+- 19.10.2027
+
+[Praxis Van der Weijden](tieraerzte/anton.html)
+---
+- 20.10.2027
+
+[Tierarztpraxis Rinteln](tieraerzte/tierarztpraxis-rinteln.html)
+---
+- 21.10.2027
+
+[Tierarztpraxis in der Altstadt Rinteln](tieraerzte/altstadt-rinteln.html)
+---
+- 22.10.2027 - 24.10.2027
+
+[Praxis Welge](tieraerzte/welge.html)
+---
+- 25.10.2027
+
+[Praxis Maxheim](tieraerzte/maxheim.html)
+---
+- 26.10.2027
+
+[Praxis von Götz](tieraerzte/von-goetz.html)
+---
+- 27.10.2027
+
+[Praxis Steinbach & Heidemann](tieraerzte/steinbach.html)
+---
+- 28.10.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 29.10.2027 - 31.10.2027
+
+[Praxis Schlingloff](tieraerzte/schlingloff.html)
+---
+- 01.11.2027
+
+[Tierarztpraxis Lauenau](tieraerzte/lauenau.html)
+---
+- 02.11.2027
+
+[Praxis Zimmermann](tieraerzte/zimmermann.html)
+---
+- 03.11.2027
+
+[Praxis Van der Weijden](tieraerzte/anton.html)
+---
+- 04.11.2027
+
+[Tierarztpraxis Rinteln](tieraerzte/tierarztpraxis-rinteln.html)
+---
+- 05.11.2027 - 07.11.2027
+
+[Praxis Schuster](tieraerzte/finkbeiner.html)
+---
+- 08.11.2027
+
+[Tierarztpraxis Bachmann](tieraerzte/bachmann.html)
+---
+- 09.11.2027
+
+[Praxis Leis](tieraerzte/leis.html)
+---
+- 10.11.2027
+
+[Praxis Maxheim](tieraerzte/maxheim.html)
+---
+- 11.11.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 12.11.2027 - 14.11.2027
+
+Tierarztpraxis Paeger
+---
+- 15.11.2027
+
+[Praxis Steinbach & Heidemann](tieraerzte/steinbach.html)
+---
+- 16.11.2027
+
+[Tierarztpraxis Rinteln](tieraerzte/tierarztpraxis-rinteln.html)
+---
+- 17.11.2027
+
+[Praxis Schönfeld](tieraerzte/schoenfeld.html)
+---
+- 18.11.2027
+
+[Praxis Shcherbyna](tieraerzte/shcherbyna.html)
+---
+- 19.11.2027 - 21.11.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 22.11.2027
+
+[Praxis von Götz](tieraerzte/von-goetz.html)
+---
+- 23.11.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 24.11.2027
+
+[Praxis Beiße](tieraerzte/beisse.html)
+---
+- 25.11.2027
+
+[Praxis Van der Weijden](tieraerzte/anton.html)
+---
+- 26.11.2027 - 28.11.2027
+
+[Praxis Schlingloff](tieraerzte/schlingloff.html)
+---
+- 29.11.2027
+
+[Tierarztpraxis Lauenau](tieraerzte/lauenau.html)
+---
+- 30.11.2027
+
+[Praxis Schlingloff](tieraerzte/schlingloff.html)
+---
+- 01.12.2027
+
+[Tierarztpraxis Lauenau](tieraerzte/lauenau.html)
+---
+- 02.12.2027
+
+[Tierarztpraxis Bachmann](tieraerzte/bachmann.html)
+---
+- 03.12.2027 - 05.12.2027
+
+[Tierarztpraxis Rinteln](tieraerzte/tierarztpraxis-rinteln.html)
+---
+- 06.12.2027
+
+[Praxis Maxheim](tieraerzte/maxheim.html)
+---
+- 07.12.2027
+
+[Praxis Welge](tieraerzte/welge.html)
+---
+- 08.12.2027
+
+[Praxis Leis](tieraerzte/leis.html)
+---
+- 09.12.2027
+
+[Praxis Beiße](tieraerzte/beisse.html)
+---
+- 10.12.2027 - 12.12.2027
+
+[Praxis Shcherbyna](tieraerzte/shcherbyna.html)
+---
+- 13.12.2027
+
+[Praxis Schuster](tieraerzte/finkbeiner.html)
+---
+- 14.12.2027
+
+[Tierarztpraxis in der Altstadt Rinteln](tieraerzte/altstadt-rinteln.html)
+---
+- 15.12.2027
+
+[Tierarztpraxis Bückeburg - Radtke](tieraerzte/radtke.html)
+---
+- 16.12.2027
+
+[Praxis Schlingloff](tieraerzte/schlingloff.html)
+---
+- 17.12.2027 - 19.12.2027
+
+[Praxis Schönfeld](tieraerzte/schoenfeld.html)
+---
+- 20.12.2027
+
+[Praxis Steinbach & Heidemann](tieraerzte/steinbach.html)
+---
+- 21.12.2027
+
+[Praxis Beiße](tieraerzte/beisse.html)
+---
+- 22.12.2027
+
+[Praxis Maxheim](tieraerzte/maxheim.html)
+---
+- 23.12.2027
+
+[Praxis Schlingloff](tieraerzte/schlingloff.html)
+---
+- 24.12.2027
+
+[Praxis Extertalbahn](tieraerzte/extertalbahn.html)
+---
+- 25.12.2027
+
+[Praxis Schlingloff](tieraerzte/schlingloff.html)
+---
+- 26.12.2027
+
+[Praxis Zimmermann](tieraerzte/zimmermann.html)
+---
+- 27.12.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 28.12.2027
+
+[Praxis Daum](tieraerzte/daum.html)
+---
+- 29.12.2027
+
+[Praxis Roeckemann & Orphanos](tieraerzte/roeckemann.html)
+---
+- 30.12.2027
+
+[Praxis Leis](tieraerzte/leis.html)
+---
+- 31.12.2027 - 01.01.2028
+
 
 Reguläre Dienstzeiten
 ===================================
